@@ -1,2 +1,18 @@
-# ai_flutter_for_work
-It addresses challenges in Flutter development such as fragmented understanding of requirements, reliance on experience for component reuse, redundant API integration, and the tendency to overlook device states and exception scenarios.
+# AI Flutter 研发助手 Demo
+
+这是一个用于比赛展示的静态 Web Demo，主题是“AI 辅助 Flutter 设备管理平台研发流程”。
+
+## 如何演示
+
+直接打开 `index.html` 即可。
+
+推荐讲解顺序：
+
+1. 左侧展示需求、接口、组件索引和 QA Bug 四类输入。
+2. 点击“生成研发分析”，说明 AI 在开发前完成结构化整理。
+3. 依次展示“开发拆解、组件复用、状态机、代码初稿、QA 清单”。
+4. 最后打开“比赛话术”，用 30 秒介绍总结价值。
+
+## 核心表达
+
+这个方案不是让 AI 替代 Flutter 开发，而是让 AI 负责需求结构化、组件检索、代码初稿、状态机梳理和测试点补充。开发者仍然负责架构判断、代码 review、业务接入、真机验证和最终质量把控。

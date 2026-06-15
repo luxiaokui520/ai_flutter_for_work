@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Flutter 研发助手 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">AI</div>
+          <div>
+            <h1>Flutter 研发助手</h1>
+            <p>设备管理需求分析 Demo</p>
+          </div>
+        </div>
+
+        <nav class="step-nav" aria-label="Demo 流程">
+          <button class="step active" data-panel="requirement">
+            <span>1</span>
+            需求输入
+          </button>
+          <button class="step" data-panel="interface">
+            <span>2</span>
+            接口说明
+          </button>
+          <button class="step" data-panel="component">
+            <span>3</span>
+            组件索引
+          </button>
+          <button class="step" data-panel="bug">
+            <span>4</span>
+            QA Bug
+          </button>
+        </nav>
+
+        <div class="metrics">
+          <div>
+            <strong id="savedTime">38%</strong>
+            <span>准备时间预估节省</span>
+          </div>
+          <div>
+            <strong id="riskCount">12</strong>
+            <span>前置识别风险点</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <section class="input-zone" aria-label="输入区">
+          <div class="toolbar">
+            <div>
+              <h2 id="panelTitle">需求输入</h2>
+              <p id="panelHint">输入产品需求、交互说明、设备链路和页面目标。</p>
+            </div>
+            <button class="icon-button" id="resetBtn" title="恢复示例内容" aria-label="恢复示例内容">
+              <span class="icon">↺</span>
+            </button>
+          </div>
+
+          <textarea id="sourceInput" spellcheck="false"></textarea>
+
+          <div class="actions">
+            <button class="secondary" id="copyPromptBtn">复制 Prompt</button>
+            <button class="primary" id="generateBtn">生成研发分析</button>
+          </div>
+
+          <div class="flow-map" aria-label="AI 辅助研发流程图">
+            <div class="flow-node active">需求结构化</div>
+            <div class="flow-line"></div>
+            <div class="flow-node">组件复用</div>
+            <div class="flow-line"></div>
+            <div class="flow-node">代码初稿</div>
+            <div class="flow-line"></div>
+            <div class="flow-node">自测清单</div>
+          </div>
+        </section>
+
+        <section class="output-zone" aria-label="输出区">
+          <div class="result-header">
+            <div>
+              <h2>AI 生成结果</h2>
+              <p>面向 Flutter 设备管理需求的开发前置分析。</p>
+            </div>
+            <span class="status-pill" id="statusPill">已生成</span>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="输出类型">
+            <button class="tab active" data-output="tasks">开发拆解</button>
+            <button class="tab" data-output="reuse">组件复用</button>
+            <button class="tab" data-output="state">状态机</button>
+            <button class="tab" data-output="code">代码初稿</button>
+            <button class="tab" data-output="qa">QA 清单</button>
+            <button class="tab" data-output="pitch">比赛话术</button>
+          </div>
+
+          <div id="resultView" class="result-view"></div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+    <script src="./script.js"></script>
+  </body>
+</html>
